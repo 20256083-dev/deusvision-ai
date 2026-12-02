@@ -13,15 +13,15 @@ foto → RGB 299×299 → Inception v3 (ImageNet, sin capa final) → 2048 carac
 
 ## Aplicación en funcionamiento
 
-Enlace de la app (Gradio): **https://0f67e00eb3e64da629.gradio.live/**
+Enlace de la app (Hugging Face): **https://huggingface.co/spaces/Proxy097/DeusVision-AI**
 
-> El enlace de Colab es temporal (aprox. 72 horas) y solo funciona mientras el cuaderno esté abierto.
+> La app corre los modelos directamente en el navegador (ONNX), sin servidor. Como respaldo, el prototipo original en Google Colab está en `deusvision_colab.py`
 
 ## Archivos
 
 | Archivo | Descripción |
 |---|---|
-| `deusvision_colab.py` | Código completo del prototipo (Google Colab + Gradio). Es el que corre la app. |
+| `deusvision_colab.py` | Prototipo original completo (Google Colab + Gradio). Sirve como versión de respaldo. |
 | `extraer_caracteristicas.py` | Extrae las características de Inception v3 de las imágenes del estudio. |
 | `datos_deusvision.npz` | Características y etiquetas ya extraídas (sin imágenes). |
 | `app.py`, `requirements.txt` | Versión alternativa para publicar la app en un servidor (no usada en la entrega). |
