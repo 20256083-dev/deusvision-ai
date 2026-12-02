@@ -13,7 +13,7 @@ foto → RGB 299×299 → Inception v3 (ImageNet, sin capa final) → 2048 carac
 
 ## Aplicación en funcionamiento
 
-Enlace de la app (Gradio): **PEGAR AQUÍ EL ENLACE gradio.live**
+Enlace de la app (Gradio): **https://b89145f23e3a94bd3b.gradio.live/**
 
 > El enlace de Colab es temporal (aprox. 72 horas) y solo funciona mientras el cuaderno esté abierto.
 
